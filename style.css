@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+header{
+    position: sticky;
+    top: 0;
+}
+/* Navbar */
+nav{
+    display: flex;
+    padding: 5px;
+    gap: 10px;
+    align-items: end;
+    
+    height: 5vh;
+    background-color: deeppink;
+    color: white;
+    border-radius: 0 0 10px 10px;
+
+}
+nav h2{
+    margin-right: auto;
+}
+nav a{
+    text-decoration: none;
+    color: white;
+}
+nav a:hover{
+    color: skyblue
+}
+
+/* banner */
+
+.banner{
+    display: flex;
+    flex-direction: column;
+    background-image: url(banner.jpg);
+    background-size: cover;
+    min-height: 95vh; 
+    align-items: center;
+    
+    color: white;
+}
+.banner h1{
+    margin:50px 0px;
+}
+.banner h3{
+    margin-bottom:40px;
+}
+.banner input{
+    margin-bottom: 30px;
+    border-radius: 10px;
+    height: 40px;
+    width: 500px;
+    border: none;
+    padding-left: 5px;
+}
+.banner-btn{
+    padding: 0% 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.banner-btn button{
+    height: 20px;
+    width: 60px;
+    border-radius: 5px;
+}
+
+/* secction popular */
+#popular{
+    display: flex;
+    gap: 20px;
+    padding: 50px;
+    justify-content: space-evenly;
+}
+.col1{
+    position: relative;
+    background-color: aqua ;
+    height: 250px;
+    width: 400px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+.col1:hover{
+    transform: translateY(-8px);
+}
+.col1 img{
+    
+    width: 100%;
+    height: 220px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.name{
+    display: flex;
+    position: absolute;
+    bottom: 0px;
+    
+    z-index: 1;
+}
+.name p{
+    text-align: center;
+}
+
+/* my tasks */
+
+#myTasks{
+    display: flex;
+    flex-direction: column;
+    background-color: aquamarine;
+    padding-left: 3%;
+    align-items: center;
+}
+#myTasks h1{
+    margin-right: auto;
+    padding-bottom: 50px;
+}
+.todo{
+    /* display:flex; */
+    position: relative;
+    padding-bottom: 20px;
+    
+}
+
+.todo input{
+    height: 30px;
+    width: 400px;
+    padding-left: 5px;
+    border: none;
+    border-radius: 10px;
+}
+.todo button{
+    right: 0;
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* taskslist */
+
+.todo ul{
+    list-style-type: none;
+}
+#taskList li button{
+    position: relative;
+    left: 0;
+    height: 40px;
+    width: 100px;
+}
+/* footer */
+
+footer{
+    text-align: center;
+    background-color: grey;
+}
+/* login page */
+#loginPopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center; 
+}
+
+.pop-content {
+    position: relative;
+    background: white;
+    width: 400px;
+    height: 450px;
+}
+.pop-content button{
+    position: absolute;
+    right: 0;
+}
+
+iframe {
+    background-color: white;
+    width: 100%;
+    height: 90%;
+    border: none; 
+}
